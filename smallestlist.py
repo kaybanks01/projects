@@ -8,6 +8,7 @@ def find_smallest(numbers):
 
 numbers = [101, 24, 27, 54, 98, 72, 32, 91, 48]
 result = find_smallest(numbers)
+
 print("The smallest number in the list is:", result)
 
 
